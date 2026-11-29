@@ -101,7 +101,7 @@ section { padding-block: 88px; }
 
 /* Hero */
 .hero { padding-block: 96px 72px; }
-.hero h1 { max-width: 15ch; }
+.hero h1 { max-width: 21ch; }
 .hero h1 em { font-style: normal; color: var(--red); }
 .hero .lead { margin-top: 18px; }
 .hero-meta { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--line); font-size: .93rem; color: var(--muted); }
@@ -222,3 +222,53 @@ td:first-child { font-weight: 600; white-space: nowrap; }
 .dot-demo { color: var(--warn-ink); background: var(--warn-bg); }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* ===== Fokus peran (satu situs, tiga jalur) ===== */
+main { display: flex; flex-direction: column; }
+main > section { width: 100%; }
+.fokus-switch { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.fokus-switch a { font-size: .9rem; text-decoration: none; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.fokus-switch a:hover { border-color: var(--ink); color: var(--ink); }
+.fokus-switch a[aria-current="true"] { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
+.fokus-switch .label { width: 100%; margin-bottom: 2px; }
+[data-v] { display: none; }
+html:not([data-fokus]) [data-v~="semua"], html[data-fokus="web"] [data-v~="web"], html[data-fokus="konten"] [data-v~="konten"], html[data-fokus="marketing"] [data-v~="marketing"] { display: revert; }
+.roles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.roles > div { padding: 26px 24px 24px 0; min-width: 0; }
+.roles > div + div { padding-left: 24px; border-left: 1px solid var(--line); }
+.roles h3 { margin-bottom: 6px; }
+.roles p { font-size: .95rem; color: var(--muted); margin-bottom: 10px; }
+.roles a { font-size: .9rem; font-weight: 600; text-decoration: none; color: var(--ink); border-bottom: 1.5px solid var(--red); }
+html[data-fokus="web"] .roles [data-role="web"], html[data-fokus="konten"] .roles [data-role="konten"], html[data-fokus="marketing"] .roles [data-role="marketing"] { background: var(--soft); padding-left: 24px; }
+@media (max-width: 800px) { .roles { grid-template-columns: 1fr; } .roles > div, .roles > div + div { padding: 20px 0; border-left: 0; } .roles > div + div { border-top: 1px solid var(--line); } }
+.roles-sec { padding-block: 0 72px; }
+
+/* urutan bagian per fokus */
+#tentang { order: 10; } #skills { order: 20; } #proyek { order: 30; } #instagram { order: 40; } #konten { order: 50; }
+#pengalaman { order: 60; } #pendidikan { order: 70; } #sertifikat { order: 80; } #kontak { order: 90; }
+.hero, .roles-sec { order: 0; }
+html[data-fokus="konten"] #konten { order: 5; } html[data-fokus="konten"] #instagram { order: 6; }
+html[data-fokus="marketing"] #konten { order: 5; } html[data-fokus="marketing"] #instagram { order: 6; } html[data-fokus="marketing"] #skills { order: 7; }
+html[data-fokus="web"] #proyek { order: 5; }
+
+/* video */
+.video { margin: 0; border-radius: 8px; overflow: hidden; background: #000; border: 1px solid rgba(255,255,255,.15); }
+.video video { display: block; width: 100%; height: auto; }
+.thumb-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+.thumb-row a { display: block; border-radius: 6px; overflow: hidden; border: 1px solid rgba(255,255,255,.15); }
+.thumb-row img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; width: 100%; }
+.thumb-row figcaption { font-size: .78rem; padding-top: 6px; }
+@media (max-width: 700px) { .thumb-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.next { border-top: 1px solid rgba(255,255,255,.18); margin-top: 32px; padding-top: 24px; }
+.next table { color: var(--on-navy); }
+.next th { color: var(--on-navy-muted); border-color: rgba(255,255,255,.18); }
+.next td { border-color: rgba(255,255,255,.12); color: var(--on-navy-muted); }
+.next td:first-child { color: var(--on-navy); white-space: normal; }
+.howto { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 22px 0; }
+.howto > div { border-top: 2px solid var(--navy); padding-top: 12px; min-width: 0; }
+.howto h4 { margin: 0 0 6px; font-size: .95rem; }
+.howto p { font-size: .92rem; color: var(--muted); margin: 0; }
+@media (max-width: 700px) { .howto { grid-template-columns: 1fr; } }
+.ig-points { columns: 2; column-gap: 40px; padding-left: 1.1em; }
+.ig-points li { break-inside: avoid; margin-bottom: .5em; }
+@media (max-width: 700px) { .ig-points { columns: 1; } }

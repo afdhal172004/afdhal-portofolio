@@ -56,3 +56,11 @@
     vids.forEach(function (v) { vo.observe(v); });
   }
 })();
+
+// Penanda tombol "Pilih fokus" yang aktif
+(function () {
+  var f = document.documentElement.getAttribute('data-fokus') || '';
+  document.querySelectorAll('.fokus-switch a').forEach(function (a) {
+    if (a.getAttribute('data-f') === f) a.setAttribute('aria-current', 'true');
+  });
+})();

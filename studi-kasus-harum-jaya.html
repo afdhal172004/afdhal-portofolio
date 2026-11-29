@@ -15,14 +15,14 @@
 <a class="skip" href="#main">Lewati ke konten</a>
 <header class="site-head">
   <div class="wrap">
-    <a class="brand" href="index.html">Afdhal <span>web developer intern</span></a>
+    <a class="brand" href="index.html">Afdhal <span>web · konten · marketing</span></a>
     <button class="nav-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Navigasi utama">
       <ul>
         <li><a href="index.html#tentang">Tentang</a></li>
         <li><a href="index.html#proyek" aria-current="page">Proyek</a></li>
         <li><a href="index.html#pengalaman">Pengalaman</a></li>
-        <li><a href="index.html#sertifikat">Sertifikat</a></li>
+        <li><a href="index.html#instagram">Instagram</a></li><li><a href="index.html#konten">Konten</a></li>
         <li><a href="index.html#kontak">Kontak</a></li>
       </ul>
     </nav>
@@ -38,12 +38,24 @@
     <div class="status"><span>Personal project</span><span>Prototype lokal</span><span>Belum dideploy</span><span>Dibantu AI (Claude)</span></div>
     <p class="lead">Redesign dan pengembangan tema WordPress dengan konsep <i>Modern Corporate Engineering</i>. PT Harum Jaya dipakai sebagai objek studi dan referensi (<a href="https://harumjaya.co.id" target="_blank" rel="noopener" style="color:inherit">harumjaya.co.id</a>). Ini bukan proyek resmi perusahaan.</p>
     <ul class="toc">
-      <li><a href="#latar">Latar belakang</a></li><li><a href="#peran">Peran saya</a></li><li><a href="#proses">Proses</a></li>
+      <li><a href="#video">Video</a></li><li><a href="#latar">Latar belakang</a></li><li><a href="#peran">Peran saya</a></li><li><a href="#proses">Proses</a></li>
       <li><a href="#desain">Desain &amp; screenshot</a></li><li><a href="#teknis">Teknologi</a></li><li><a href="#fitur">Fitur</a></li>
       <li><a href="#tantangan">Tantangan</a></li><li><a href="#status">Status</a></li>
     </ul>
   </div>
 </div>
+
+<section id="video" style="padding-block:48px 0">
+  <div class="wrap">
+    <figure class="video" style="border-color:var(--line)">
+      <video controls preload="none" playsinline poster="assets/img/walkthrough-poster.webp" width="1280" height="720">
+        <source src="assets/video/walkthrough-harumjaya.mp4" type="video/mp4">
+        <a href="assets/video/walkthrough-harumjaya.mp4">Unduh video walkthrough</a>
+      </video>
+    </figure>
+    <figcaption>Video walkthrough 94 detik dari prototype lokal. Semua foto adalah ilustrasi DEMO.</figcaption>
+  </div>
+</section>
 
 <section id="latar">
   <div class="wrap cols">
@@ -186,6 +198,7 @@
           <tr><td>Daftar proyek, kategori &amp; filter</td><td><span class="dot-ok">Berjalan</span></td><td>Filter bekerja, tetapi isinya 6 contoh proyek DEMO</td></tr>
           <tr><td>Galeri &amp; lightbox</td><td><span class="dot-ok">Berjalan</span></td><td>Gambar yang tampil adalah ilustrasi DEMO</td></tr>
           <tr><td>Keselamatan &amp; kualitas, LPK, karir, guest house</td><td><span class="dot-ok">Berjalan</span></td><td>Jadwal, lowongan, dan tarif masih placeholder</td></tr>
+          <tr><td>Lokasi di Google Maps</td><td><span class="dot-ok">Berjalan</span></td><td>Alamat bisa diklik; peta tersemat di Kontak dan Guest House (titik perlu konfirmasi)</td></tr>
           <tr><td>Tombol konsultasi</td><td><span class="dot-ok">Berjalan</span></td><td>Mengarah ke halaman Kontak</td></tr>
           <tr><td>Formulir (kontak, LPK, lamaran, booking)</td><td><span class="dot-demo">DEMO</span></td><td>Validasi berjalan, tetapi data belum dikirim ke mana pun</td></tr>
           <tr><td>WhatsApp melayang</td><td><span class="dot-demo">DEMO</span></td><td>Nomor resmi belum ada; tombol hanya menampilkan pemberitahuan</td></tr>
@@ -215,14 +228,20 @@
     <div>
       <h2>Status dan batasan prototype</h2>
       <p><b>Prototype lokal, belum dideploy</b> ke server produksi. Website harumjaya.co.id tidak diubah.</p>
-      <p>Hal-hal berikut perlu diintegrasikan, diverifikasi, atau disetujui sebelum website bisa dipakai di produksi:</p>
-      <ul class="plain">
-        <li>Formulir kontak belum terhubung ke sistem pengiriman data (butuh plugin formulir dan SMTP).</li>
-        <li>Nomor WhatsApp resmi belum ada di konfigurasi tema.</li>
-        <li>File PDF company profile belum tersedia.</li>
-        <li>Sebagian data sertifikat dan data perusahaan masih placeholder.</li>
-        <li>Data dan foto proyek asli masih menunggu informasi resmi.</li>
-      </ul>
+      <p>Langkah berikutnya sebelum website bisa dipakai di produksi:</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th scope="col">Bagian (masih DEMO)</th><th scope="col">Langkah di tahap staging atau produksi</th></tr></thead>
+          <tbody>
+            <tr><td>Formulir</td><td>Pasang plugin formulir dan SMTP, uji pengiriman ke email perusahaan, tambahkan anti-spam.</td></tr>
+            <tr><td>WhatsApp</td><td>Isi nomor resmi di konfigurasi tema; tombol langsung membuka chat.</td></tr>
+            <tr><td>Company profile</td><td>Unggah PDF resmi ke Media Library dan tautkan ke tombol unduh.</td></tr>
+            <tr><td>Data &amp; sertifikat</td><td>Ganti placeholder dan contoh proyek dengan data serta foto asli yang sudah diverifikasi.</td></tr>
+            <tr><td>Peta</td><td>Ganti titik pencarian alamat dengan tautan profil Google Maps resmi.</td></tr>
+            <tr><td>Rilis</td><td>Uji lintas browser, ukur performa (Lighthouse), lalu deploy setelah disetujui.</td></tr>
+          </tbody>
+        </table>
+      </div>
       <p><b>Pengujian yang sudah dilakukan (lokal):</b> semua halaman bisa dibuka, 34 halaman ekspor statis tanpa tautan rusak, tidak ada scroll menyamping di mobile, filter proyek dan validasi formulir berfungsi. Pengujian lintas browser dan uji performa terukur belum dilakukan dan perlu dikerjakan lebih lanjut.</p>
       <div class="btns"><a class="btn btn--fill" href="index.html#kontak">Hubungi saya</a><a class="btn btn--line" href="index.html#proyek-lain">Proyek lainnya</a></div>
     </div>

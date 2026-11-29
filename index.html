@@ -3,31 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Afdhal — Portofolio Web Developer Intern</title>
-<meta name="description" content="Portofolio Afdhal, lulusan S1 Ilmu Ekonomi UIN Ar-Raniry yang melamar posisi Web Developer Intern. Studi kasus utama: prototype tema WordPress Harum Jaya 2026.">
+<title>Afdhal — Portofolio Web, Konten & Digital Marketing</title>
+<meta name="description" content="Portofolio Afdhal, lulusan S1 Ilmu Ekonomi UIN Ar-Raniry: pengembangan web & multimedia, konten kreator, dan digital marketing.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Afdhal — Portofolio Web Developer Intern">
-<meta property="og:description" content="Studi kasus prototype tema WordPress Harum Jaya 2026, proyek pendukung, pengalaman, dan sertifikat.">
+<meta property="og:title" content="Afdhal — Portofolio Web, Konten & Digital Marketing">
+<meta property="og:description" content="Studi kasus prototype WordPress Harum Jaya 2026, rencana Instagram, konten afiliasi TikTok, dan materi promosi UMKM.">
 <meta property="og:image" content="assets/img/hj-home.webp">
 <meta property="og:locale" content="id_ID">
+<script>
+  // Fokus peran dari ?fokus=web|konten|marketing (dipasang sebelum tampil agar tidak berkedip)
+  (function () { try { var f = new URLSearchParams(location.search).get('fokus'); if (/^(web|konten|marketing)$/.test(f)) document.documentElement.setAttribute('data-fokus', f); } catch (e) {} })();
+</script>
 <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Afdhal","jobTitle":"Web Developer Intern (pelamar)","alumniOf":{"@type":"CollegeOrUniversity","name":"Universitas Islam Negeri Ar-Raniry Banda Aceh"},"address":{"@type":"PostalAddress","addressLocality":"Banda Aceh","addressCountry":"ID"},"email":"mailto:afdhal172004@gmail.com"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Afdhal","url":"https://afdhal-portofolio.netlify.app","jobTitle":"Web & Multimedia, Konten Kreator, Digital Marketing","alumniOf":{"@type":"CollegeOrUniversity","name":"Universitas Islam Negeri Ar-Raniry Banda Aceh"},"address":{"@type":"PostalAddress","addressLocality":"Banda Aceh","addressCountry":"ID"},"email":"mailto:afdhal172004@gmail.com"}</script>
 </head>
 <body>
 <a class="skip" href="#main">Lewati ke konten</a>
 
 <header class="site-head">
   <div class="wrap">
-    <a class="brand" href="index.html">Afdhal <span>web developer intern</span></a>
+    <a class="brand" href="index.html">Afdhal <span>web · konten · marketing</span></a>
     <button class="nav-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Navigasi utama">
       <ul>
         <li><a href="#tentang">Tentang</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#proyek">Web</a></li>
+        <li><a href="#instagram">Instagram</a></li>
+        <li><a href="#konten">Konten</a></li>
         <li><a href="#pengalaman">Pengalaman</a></li>
-        <li><a href="#pendidikan">Pendidikan</a></li>
         <li><a href="#sertifikat">Sertifikat</a></li>
         <li><a href="#kontak">Kontak</a></li>
       </ul>
@@ -39,17 +44,56 @@
 
 <section class="hero">
   <div class="wrap">
-    <p class="label label--red">Afdhal · Web Developer Intern</p>
-    <h1>Dari memahami kebutuhan bisnis, ke <em>website</em> yang tertata.</h1>
-    <p class="lead">Saya lulusan S1 Ilmu Ekonomi yang sedang membangun karier di pengembangan web. Proyek utama saya adalah prototype tema WordPress untuk PT Harum Jaya. Saya mengembangkannya bersama asisten AI, mulai dari audit website lama sampai pengujian lokal.</p>
+    <p class="label label--red">Afdhal ·
+      <span data-v="semua">Web &amp; Multimedia · Konten Kreator · Digital Marketing</span>
+      <span data-v="web">Web &amp; Multimedia</span>
+      <span data-v="konten">Konten Kreator</span>
+      <span data-v="marketing">Digital Marketing</span>
+    </p>
+    <h1>
+      <span data-v="semua">Lulusan ekonomi yang membangun <em>website</em> dan konten dari kebutuhan bisnis.</span>
+      <span data-v="web">Dari memahami kebutuhan bisnis, ke <em>website</em> yang tertata.</span>
+      <span data-v="konten">Konten pendek yang jelas: produk, manfaat, dan <em>alasan</em> untuk membeli.</span>
+      <span data-v="marketing">Pemasaran digital dengan cara berpikir <em>ekonomi</em>: data dulu, baru keputusan.</span>
+    </h1>
+    <p class="lead">
+      <span data-v="semua web">Saya lulusan S1 Ilmu Ekonomi UIN Ar-Raniry. Saya mengembangkan prototype tema WordPress bersama asisten AI, merancang ulang Instagram sebuah perusahaan konstruksi, membuat konten afiliasi TikTok sejak 2025, dan menyusun materi promosi UMKM dengan Canva dan CapCut.</span>
+      <span data-v="konten">Sejak 2025 saya mengelola akun konten afiliasi TikTok @modifin.id: memilih produk, menulis hook promo, merekam, dan menyunting video review dengan CapCut. Saya juga membuat poster, katalog, dan video pendek untuk UMKM lokal.</span>
+      <span data-v="marketing">Latar Ilmu Ekonomi membuat saya terbiasa membaca pasar, harga, dan perilaku konsumen. Saya mempraktikkannya sebagai affiliate marketer TikTok Shop dan Tokopedia, di toko ritel, dan saat menyusun rencana Instagram serta materi promosi.</span>
+    </p>
     <div class="btns">
-      <a class="btn btn--fill arrow" href="#proyek">Lihat Proyek</a>
+      <a class="btn btn--fill arrow" href="#proyek" data-v="semua web">Lihat Proyek</a>
+      <a class="btn btn--fill arrow" href="#konten" data-v="konten marketing">Lihat Karya Konten</a>
       <a class="btn btn--line" href="files/CV_Afdhal.pdf" download>Unduh CV (PDF)</a>
     </div>
-    <div class="hero-meta">
-      <span><b>S1 Ilmu Ekonomi</b> · UIN Ar-Raniry · IPK 3,48</span>
-      <span><b>Banda Aceh</b>, Aceh</span>
-      <span>Melamar melalui <b>MagangHub</b></span>
+    <div class="fokus-switch" aria-label="Pilih fokus peran">
+      <span class="label">Pilih fokus</span>
+      <a href="index.html" data-f="">Semua</a>
+      <a href="?fokus=web" data-f="web">Web &amp; Multimedia</a>
+      <a href="?fokus=konten" data-f="konten">Konten Kreator</a>
+      <a href="?fokus=marketing" data-f="marketing">Digital Marketing</a>
+    </div>
+  </div>
+</section>
+
+<section class="roles-sec" aria-label="Ringkasan tiga fokus peran">
+  <div class="wrap">
+    <div class="roles">
+      <div data-role="web">
+        <h3>Web &amp; Multimedia</h3>
+        <p>Prototype tema WordPress (CPT, template PHP, CSS responsif), video walkthrough, dan pengolahan aset visual.</p>
+        <a href="#proyek">Studi kasus Harum Jaya 2026</a>
+      </div>
+      <div data-role="konten">
+        <h3>Konten Kreator</h3>
+        <p>Video review produk dengan hook promo, materi visual UMKM, dan dokumentasi kegiatan lapangan.</p>
+        <a href="#konten">Karya konten &amp; visual</a>
+      </div>
+      <div data-role="marketing">
+        <h3>Digital Marketing</h3>
+        <p>Afiliasi TikTok Shop dan Tokopedia, analitik konten, rencana Instagram, dan latar Ilmu Ekonomi.</p>
+        <a href="#instagram">Rencana Instagram</a>
+      </div>
     </div>
   </div>
 </section>
@@ -58,108 +102,133 @@
   <div class="wrap cols">
     <p class="label">Tentang saya</p>
     <div>
-      <h2>Latar ekonomi, minat pada web</h2>
-      <p>Saya menyelesaikan S1 Ilmu Ekonomi di Fakultas Ekonomi dan Bisnis Islam UIN Ar-Raniry Banda Aceh (2022–2026). Dari kuliah dan pekerjaan, saya terbiasa melihat sesuatu dari sisi kebutuhan: apa yang dicari pelanggan, informasi apa yang perlu mudah ditemukan, dan proses mana yang bisa dibuat lebih rapi.</p>
-      <p>Pengalaman praktik saya beragam. Saya pernah melayani pelanggan dan mengelola stok di toko ritel, memproduksi konten video untuk afiliasi TikTok Shop, mengurus administrasi surat di Sekretariat Daerah Kota Banda Aceh, dan menyusun katalog produk UMKM.</p>
-      <p>Ketertarikan saya pada pengembangan web tumbuh dari situ. Saya belajar dengan mengerjakan proyek nyata. Saya mulai dengan mengaudit website yang sudah ada, menulis aturan proyek yang jelas, lalu mengembangkan dan menguji hasilnya bersama asisten AI, sambil mempelajari alasan di balik setiap keputusan teknis. Saya tidak berlatar Teknik Informatika, jadi saya menunjukkan kemampuan lewat hasil kerja dan proses yang terdokumentasi.</p>
+      <h2>Latar ekonomi, praktik digital</h2>
+      <p>Saya menyelesaikan S1 Ilmu Ekonomi di Fakultas Ekonomi dan Bisnis Islam UIN Ar-Raniry Banda Aceh (2022–2026). Dari kuliah dan pekerjaan, saya terbiasa melihat sesuatu dari sisi kebutuhan: apa yang dicari pelanggan, informasi apa yang perlu mudah ditemukan, dan pesan apa yang membuat orang tertarik.</p>
+      <p>Pengalaman praktik saya beragam. Saya pernah melayani pelanggan dan mengelola stok di toko ritel, memproduksi konten video afiliasi, mengurus administrasi dan dokumentasi di Sekretariat Daerah Kota Banda Aceh, bertugas di KPM kebencanaan, dan menyusun materi promosi UMKM.</p>
+      <p>Saya belajar dengan mengerjakan proyek nyata: mengaudit yang sudah ada, menetapkan aturan yang jelas, lalu mengerjakan dan menguji hasilnya. Untuk pekerjaan teknis seperti kode tema WordPress, saya bekerja bersama asisten AI dan menuliskan pembagian perannya secara terbuka. Saya tidak berlatar Teknik Informatika atau desain, jadi saya menunjukkan kemampuan lewat hasil kerja.</p>
     </div>
   </div>
 </section>
 
 <section id="skills">
   <div class="wrap">
-    <div class="sec-head"><p class="label">Skills</p><div><h2>Kemampuan yang punya bukti</h2><p class="lead">Disusun dari CV, sertifikat, dan proyek yang ada di halaman ini, tanpa persentase kemampuan.</p></div></div>
+    <div class="sec-head"><p class="label">Skills</p><div><h2>Kemampuan yang punya bukti</h2><p class="lead">Disusun dari CV, sertifikat, dan karya di halaman ini, tanpa persentase kemampuan.</p></div></div>
     <div class="skills">
       <div>
-        <h3>Web Development</h3>
-        <ul class="tags"><li>Struktur tema WordPress klasik</li><li>Custom Post Type &amp; taxonomy</li><li>HTML semantik</li><li>CSS layout responsif</li><li>JavaScript dasar untuk interaksi</li><li>SEO dasar: meta, Open Graph, Schema.org</li><li>Optimasi gambar WebP</li><li>Pengujian tampilan desktop &amp; mobile</li></ul>
+        <h3>Konten &amp; Multimedia</h3>
+        <ul class="tags"><li>Video pendek vertikal</li><li>Review produk</li><li>Hook diskon &amp; promo</li><li>Caption &amp; informasi produk</li><li>Poster &amp; packshot</li><li>Katalog produk</li><li>Dokumentasi foto kegiatan</li><li>Video walkthrough website</li></ul>
       </div>
       <div>
-        <h3>Technical Skills</h3>
-        <ul class="tags"><li>Audit struktur informasi website</li><li>Analisis ekonomi &amp; tren pasar</li><li>Analitik konten (tayangan, klik, konversi)</li><li>Administrasi &amp; pengolahan data</li><li>Manajemen inventaris ritel</li></ul>
+        <h3>Digital Marketing</h3>
+        <ul class="tags"><li>TikTok Shop Affiliate</li><li>Tokopedia Affiliate</li><li>Riset produk &amp; tren</li><li>Analitik konten (tayangan, klik, konversi)</li><li>Perencanaan konten Instagram</li><li>Analisis ekonomi &amp; pasar</li></ul>
+      </div>
+      <div>
+        <h3>Web Development</h3>
+        <ul class="tags"><li>Struktur tema WordPress klasik</li><li>Custom Post Type &amp; taxonomy</li><li>HTML semantik</li><li>CSS layout responsif</li><li>JavaScript dasar</li><li>SEO dasar &amp; Schema.org</li><li>Optimasi gambar WebP</li></ul>
       </div>
       <div>
         <h3>Tools</h3>
-        <ul class="tags"><li>WordPress</li><li>Claude (asisten AI)</li><li>Google Docs &amp; Google Sheets</li><li>Microsoft Office</li><li>TikTok Shop &amp; Tokopedia Affiliate</li><li>Penyuntingan video pendek</li></ul>
+        <ul class="tags"><li>Canva</li><li>CapCut</li><li>WordPress</li><li>Claude (asisten AI)</li><li>Google Docs &amp; Google Sheets</li><li>Microsoft Office</li></ul>
       </div>
       <div>
         <h3>Professional Skills</h3>
-        <ul class="tags"><li>Problem solving</li><li>Berpikir analitis</li><li>Disiplin &amp; etos kerja</li><li>Kerja sama tim</li><li>Pelayanan pelanggan</li><li>Bahasa Indonesia (aktif)</li><li>Bahasa Inggris &amp; Arab (menengah)</li></ul>
+        <ul class="tags"><li>Problem solving</li><li>Berpikir analitis</li><li>Disiplin &amp; etos kerja</li><li>Kerja sama tim</li><li>Pelayanan pelanggan</li><li>Administrasi</li></ul>
       </div>
-      <p class="note small muted">Kemampuan web development masih di tingkat dasar dan terus saya pelajari. Detail apa yang saya kerjakan sendiri dan apa yang dibantu AI ada di <a href="studi-kasus-harum-jaya.html#peran">studi kasus</a>.</p>
+      <div>
+        <h3>Bahasa</h3>
+        <ul class="tags"><li>Indonesia (aktif)</li><li>Inggris (menengah)</li><li>Arab (menengah)</li></ul>
+      </div>
+      <p class="note small muted">Kemampuan web development masih di tingkat dasar dan terus saya pelajari. Pembagian kerja dengan AI dijelaskan di <a href="studi-kasus-harum-jaya.html#peran">studi kasus</a>.</p>
     </div>
   </div>
 </section>
 
 <section id="proyek" class="feature">
   <div class="wrap">
-    <div class="sec-head"><p class="label">Proyek utama</p><div>
+    <div class="sec-head"><p class="label">Proyek web</p><div>
       <h2>Harum Jaya 2026: redesign tema WordPress</h2>
       <div class="status"><span>Personal project</span><span>Prototype lokal</span><span>Belum dideploy</span><span>Dibantu AI</span></div>
       <p class="lead">Prototype tema WordPress baru yang mengambil PT Harum Jaya, perusahaan konstruksi dan LPK di Banda Aceh, sebagai objek studi. Ini bukan proyek resmi perusahaan, dan saya bukan karyawan atau vendor PT Harum Jaya.</p>
     </div></div>
-    <div class="feat-grid">
-      <div>
-        <figure class="shot"><img src="assets/img/hj-home.webp" srcset="assets/img/hj-home-800.webp 800w, assets/img/hj-home.webp 1600w" sizes="(max-width: 860px) 100vw, 660px" width="1600" height="1000" alt="Tampilan beranda prototype Harum Jaya 2026 di desktop" loading="lazy"></figure>
-        <figcaption>Beranda versi desktop (lokal). Foto latar adalah ilustrasi AI berlabel "Ilustrasi DEMO", bukan dokumentasi proyek asli.</figcaption>
-      </div>
-      <div>
-        <figure class="shot mobile"><img src="assets/img/hj-mobile.webp" width="600" height="1298" alt="Tampilan beranda prototype Harum Jaya di layar ponsel" loading="lazy"></figure>
-        <figcaption>Tampilan mobile, lebar 390 px.</figcaption>
+
+    <figure class="video">
+      <video controls preload="none" playsinline poster="assets/img/walkthrough-poster.webp" width="1280" height="720">
+        <source src="assets/video/walkthrough-harumjaya.mp4" type="video/mp4">
+        Browser Anda tidak mendukung video. <a href="assets/video/walkthrough-harumjaya.mp4">Unduh video walkthrough</a>.
+      </video>
+    </figure>
+    <figcaption>Video walkthrough 94 detik, direkam dari prototype lokal: beranda, layanan, filter proyek, profil, LPK, validasi formulir, dan tampilan mobile. Semua foto adalah ilustrasi DEMO.</figcaption>
+
+    <div class="thumb-row">
+      <figure><a href="studi-kasus-harum-jaya.html#desain"><img src="assets/img/hj-sec3-800.webp" width="800" height="500" alt="Bagian layanan" loading="lazy"></a><figcaption>Layanan</figcaption></figure>
+      <figure><a href="studi-kasus-harum-jaya.html#desain"><img src="assets/img/hj-proyek-800.webp" width="800" height="500" alt="Halaman proyek dengan filter" loading="lazy"></a><figcaption>Proyek &amp; filter</figcaption></figure>
+      <figure><a href="studi-kasus-harum-jaya.html#desain"><img src="assets/img/hj-tentang-800.webp" width="800" height="500" alt="Halaman tentang kami" loading="lazy"></a><figcaption>Tentang Kami</figcaption></figure>
+      <figure><a href="studi-kasus-harum-jaya.html#desain"><img src="assets/img/hj-sec6-800.webp" width="800" height="500" alt="Bagian keselamatan dan kualitas" loading="lazy"></a><figcaption>Keselamatan &amp; kualitas</figcaption></figure>
+    </div>
+
+    <dl class="facts">
+      <div><dt>Masalah</dt><dd>Menu website lama menumpuk dan informasi layanan tersebar, sehingga perlu struktur yang lebih tertata.</dd></div>
+      <div><dt>Teknologi</dt><dd>WordPress, PHP, HTML, CSS kustom, JavaScript murni (vanilla), Custom Post Type, WebP, font lokal, Schema.org, peta Google Maps.</dd></div>
+      <div><dt>Hasil</dt><dd>9 menu utama, beranda dengan 14 bagian, layanan dan proyek dengan filter, lokasi yang bisa dibuka di Google Maps, serta paket tema siap diuji di staging.</dd></div>
+      <div><dt>Peran saya</dt><dd>Brief, aturan data, audit, aset visual, tinjauan, dan video walkthrough. Kode tema ditulis oleh Claude berdasarkan brief tersebut.</dd></div>
+    </dl>
+
+    <div class="next">
+      <h3>Status dan langkah berikutnya</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th scope="col">Bagian (masih DEMO)</th><th scope="col">Langkah di tahap staging atau produksi</th></tr></thead>
+          <tbody>
+            <tr><td>Formulir kontak, LPK, dan lamaran</td><td>Pasang plugin formulir dan SMTP, uji pengiriman ke email perusahaan, tambahkan anti-spam.</td></tr>
+            <tr><td>Tombol WhatsApp</td><td>Isi nomor resmi di konfigurasi tema; tombol langsung membuka chat.</td></tr>
+            <tr><td>Company profile PDF</td><td>Unggah file resmi ke Media Library dan tautkan ke tombol unduh.</td></tr>
+            <tr><td>Data proyek, sertifikat, dan angka</td><td>Ganti contoh DEMO dengan data dan foto asli setelah diverifikasi perusahaan.</td></tr>
+            <tr><td>Pengujian</td><td>Uji lintas browser, ukur performa (Lighthouse), lalu deploy setelah disetujui.</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
-    <dl class="facts">
-      <div><dt>Latar belakang</dt><dd>Website lama memiliki menu yang menumpuk dan informasi layanan yang tersebar, sehingga perlu struktur yang lebih tertata.</dd></div>
-      <div><dt>Teknologi</dt><dd>WordPress, PHP, HTML, CSS kustom, JavaScript murni (vanilla), Custom Post Type, WebP, font lokal, Schema.org.</dd></div>
-      <div><dt>Hasil</dt><dd>Prototype 9 menu utama, beranda dengan 14 bagian, halaman layanan dan proyek dengan filter, serta paket tema siap diuji di staging.</dd></div>
-      <div><dt>Batasan</dt><dd>Formulir belum terhubung, nomor WhatsApp dan PDF company profile belum tersedia, dan data proyek masih contoh DEMO.</dd></div>
-    </dl>
     <div class="btns"><a class="btn btn--light arrow" href="studi-kasus-harum-jaya.html">Baca studi kasus lengkap</a></div>
   </div>
 </section>
 
-<section id="proyek-lain">
+<section id="instagram">
   <div class="wrap">
-    <div class="sec-head"><p class="label">Proyek pendukung</p><div><h2>Konten dan materi promosi</h2></div></div>
-
-    <article class="proj">
+    <div class="sec-head"><p class="label">Proyek media sosial</p><div>
+      <h2>Rencana pengembangan Instagram @pt.harumjaya</h2>
+      <div class="status" style="color:var(--red)"><span>Konsep</span><span>Belum diterapkan</span><span>Bukan proyek resmi</span></div>
+      <p class="lead">Rencana pengembangan akun Instagram perusahaan konstruksi yang sama, disiapkan sebagai bahan presentasi.</p>
+    </div></div>
+    <div class="cols">
+      <p class="label">Isi rencana</p>
       <div>
-        <h3>Katalog &amp; paket promosi TAYA Kelapa Jelly</h3>
-        <p class="muted small">November 2026 · materi promosi untuk produk UMKM olahan kelapa muda</p>
-        <p>Saya menyusun materi promosi dan informasi produk untuk merek lokal TAYA, milik Arifantaya. Tujuannya membantu pemasaran ke konsumen dan penawaran ke mitra reseller.</p>
-        <ul class="plain">
-          <li>Katalog produk PDF 3 halaman: identitas merek, empat varian kemasan, dan daftar harga.</li>
-          <li>Poster promosi dan packshot berlatar putih untuk tiap varian: Cup, Botol, Batok, dan Original.</li>
-          <li>Empat video promosi pendek, sekitar 8 detik per varian.</li>
-          <li>Warna, tipografi judul, dan ikon keunggulan produk dibuat seragam di semua materi.</li>
+        <ul class="ig-points">
+          <li><b>Audit akun:</b> meninjau tampilan feed, jenis postingan, dan konsistensi visual yang sudah ada.</li>
+          <li><b>Arah tampilan:</b> lebih premium tanpa menghilangkan identitas dan tema asli perusahaan.</li>
+          <li><b>Template postingan:</b> format yang rapi dan konsisten agar mudah diproduksi berulang.</li>
+          <li><b>Penyajian:</b> dirangkum dalam presentasi untuk dibahas bersama tim.</li>
         </ul>
-        <p class="small muted">Tidak ada klaim angka penjualan. Proyek ini menunjukkan kemampuan menyusun informasi produk secara visual dan terstruktur.</p>
+        <p class="small muted">Rencana ini belum diterapkan di akun asli dan tidak memakai data Insights. Contoh visual dari presentasinya bisa saya tunjukkan saat interview.</p>
       </div>
-      <div>
-        <div class="thumbs">
-          <img src="assets/img/taya-katalog.webp" width="662" height="936" alt="Sampul katalog produk TAYA Kelapa Jelly" loading="lazy">
-          <img src="assets/img/taya-poster-botol.webp" width="700" height="938" alt="Poster promosi TAYA Kelapa Muda Jelly varian botol" loading="lazy">
-          <img src="assets/img/taya-poster-original.webp" width="700" height="938" alt="Poster promosi TAYA Kelapa Segar Original" loading="lazy">
-          <img src="assets/img/taya-packshot-cup.webp" width="700" height="938" alt="Packshot TAYA Jelly Cup berlatar putih" loading="lazy">
-        </div>
-        <p class="small muted" style="margin-top:10px">Katalog, poster, dan packshot TAYA.</p>
-        <div class="vids">
-          <figure><video src="assets/video/taya-cup.mp4" poster="assets/img/taya-video-cup.webp" width="720" height="1280" controls muted loop playsinline preload="none" aria-label="Video promosi TAYA Kelapa Jelly Cup"></video><figcaption>Cup</figcaption></figure>
-          <figure><video src="assets/video/taya-botol.mp4" poster="assets/img/taya-video-botol.webp" width="720" height="1280" controls muted loop playsinline preload="none" aria-label="Video promosi TAYA Kelapa Muda Jelly varian botol"></video><figcaption>Botol</figcaption></figure>
-          <figure><video src="assets/video/taya-batok.mp4" poster="assets/img/taya-video-batok.webp" width="720" height="1280" controls muted loop playsinline preload="none" aria-label="Video promosi TAYA Kelapa Jelly Batok"></video><figcaption>Batok</figcaption></figure>
-          <figure><video src="assets/video/taya-original.mp4" poster="assets/img/taya-video-original.webp" width="720" height="1280" controls muted loop playsinline preload="none" aria-label="Video promosi TAYA Kelapa Segar Original"></video><figcaption>Original</figcaption></figure>
-        </div>
-        <p class="small muted" style="margin-top:10px">Video promosi per varian, sekitar 8 detik. Diputar tanpa suara saat terlihat di layar.</p>
-      </div>
-    </article>
+    </div>
+  </div>
+</section>
+
+<section id="konten" class="band">
+  <div class="wrap">
+    <div class="sec-head"><p class="label">Konten &amp; multimedia</p><div><h2>Karya konten dan materi promosi</h2></div></div>
 
     <article class="proj">
       <div>
-        <h3>Konten digital &amp; afiliasi TikTok Shop</h3>
-        <p class="muted small">Agustus 2025 – sekarang · freelance</p>
-        <p>Saya mengelola akun konten afiliasi secara mandiri. Pekerjaannya meliputi riset produk yang sedang tren, pengambilan gambar, penyuntingan video pendek, penulisan hook dan caption, sampai membaca analitik untuk merencanakan konten berikutnya.</p>
-        <p>Kebiasaan membaca data tayangan dan klik ini relevan untuk web: keputusan desain sebaiknya berangkat dari perilaku pengguna, bukan dugaan.</p>
-        <p class="small muted">Tangkapan layar di samping hanya menunjukkan bahwa aktivitas ini nyata. Saya tidak mengklaim jumlah penjualan atau komisi tertentu.</p>
+        <h3>Konten afiliasi TikTok · @modifin.id</h3>
+        <p class="muted small">Agustus 2025 – sekarang · freelance · TikTok Shop &amp; Tokopedia</p>
+        <p>Saya mengelola akun ini sendiri, dari memilih produk sampai membaca hasilnya. Semua video direkam dan disunting dengan CapCut.</p>
+        <div class="howto">
+          <div><h4>Hook</h4><p>Dibuka dengan diskon atau promo yang sedang berlaku, supaya penonton langsung tahu alasan untuk berhenti menggulir.</p></div>
+          <div><h4>Format</h4><p>Review produk: tampilkan barangnya, jelaskan manfaat, lalu detail produk (ukuran, isi, cara pakai).</p></div>
+          <div><h4>Evaluasi</h4><p>Tayangan, klik, dan konversi dibaca di analitik untuk memilih produk dan hook berikutnya.</p></div>
+        </div>
+        <p class="small muted">Tangkapan layar hanya menunjukkan aktivitas ini nyata. Saya tidak mengklaim jumlah penjualan atau komisi.</p>
       </div>
       <div>
         <div class="thumbs thumbs--2">
@@ -168,13 +237,70 @@
         </div>
       </div>
     </article>
+
+    <article class="proj">
+      <div>
+        <h3>Paket promosi TAYA Kelapa Jelly</h3>
+        <p class="muted small">November 2026 · UMKM olahan kelapa muda milik Arifantaya</p>
+        <p>Saya menyusun materi promosi untuk konsumen dan calon reseller:</p>
+        <ul class="plain">
+          <li>Katalog PDF 3 halaman: identitas merek, empat varian kemasan, dan daftar harga.</li>
+          <li>Poster dan packshot berlatar putih untuk varian Cup, Botol, Batok, dan Original.</li>
+          <li>Empat video promosi vertikal sekitar 8 detik, satu per varian.</li>
+          <li>Pesan visual yang sama di semua materi: segar, alami, dan nama varian terbaca jelas.</li>
+        </ul>
+        <div class="thumbs" style="margin-top:18px">
+          <img src="assets/img/taya-katalog.webp" width="662" height="936" alt="Sampul katalog produk TAYA Kelapa Jelly" loading="lazy">
+          <img src="assets/img/taya-poster-botol.webp" width="700" height="938" alt="Poster TAYA varian botol" loading="lazy">
+          <img src="assets/img/taya-poster-original.webp" width="700" height="938" alt="Poster TAYA Kelapa Segar Original" loading="lazy">
+          <img src="assets/img/taya-packshot-cup.webp" width="700" height="938" alt="Packshot TAYA Jelly Cup" loading="lazy">
+        </div>
+      </div>
+      <div>
+        <div class="vids">
+          <figure><video src="assets/video/taya-video-4.mp4" poster="assets/img/taya-video-4.webp" width="406" height="720" controls muted loop playsinline preload="none" aria-label="Video promosi TAYA Kelapa Jelly Cup"></video><figcaption>Cup</figcaption></figure>
+          <figure><video src="assets/video/taya-video-1.mp4" poster="assets/img/taya-video-1.webp" width="406" height="720" controls muted loop playsinline preload="none" aria-label="Video promosi TAYA Kelapa Muda Jelly varian botol"></video><figcaption>Botol</figcaption></figure>
+          <figure><video src="assets/video/taya-video-3.mp4" poster="assets/img/taya-video-3.webp" width="406" height="720" controls muted loop playsinline preload="none" aria-label="Video promosi TAYA Kelapa Jelly Batok"></video><figcaption>Batok</figcaption></figure>
+          <figure><video src="assets/video/taya-video-2.mp4" poster="assets/img/taya-video-2.webp" width="406" height="720" controls muted loop playsinline preload="none" aria-label="Video promosi TAYA Kelapa Segar Original"></video><figcaption>Original</figcaption></figure>
+        </div>
+        <p class="small muted" style="margin-top:10px">Video promosi per varian, diputar tanpa suara saat terlihat di layar. Tidak ada klaim angka penjualan.</p>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div>
+        <h3>Dokumentasi kegiatan lapangan</h3>
+        <p class="muted small">PKL Sekretariat Daerah Kota Banda Aceh · KPM Tematik Kebencanaan</p>
+        <p>Saat PKL, saya membantu dokumentasi foto kegiatan kantor. Saat KPM, saya terlibat langsung di kegiatan pascabanjir bersama warga dan sekolah.</p>
+        <p>Pengalaman ini membiasakan saya mencatat siapa, apa, di mana, dan kapan. Itulah bahan dasar konten berita dan komunikasi publik.</p>
+      </div>
+      <div>
+        <div class="thumbs thumbs--2" style="max-width:none">
+          <img src="assets/img/magang-1.webp" width="900" height="675" alt="Dokumentasi kegiatan di Sekretariat Daerah Kota Banda Aceh" loading="lazy" style="aspect-ratio:4/3">
+          <img src="assets/img/magang-2.webp" width="700" height="525" alt="Dokumentasi kegiatan PKL" loading="lazy" style="aspect-ratio:4/3">
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
-<section id="pengalaman" class="band">
+<section id="pengalaman">
   <div class="wrap">
     <div class="sec-head"><p class="label">Pengalaman</p><div><h2>Pengalaman kerja &amp; kegiatan</h2></div></div>
     <ol class="xp">
+      <li>
+        <p class="when">Agu 2025 – sekarang</p>
+        <div>
+          <h3>Affiliate Marketer &amp; Digital Content Creator</h3>
+          <p class="org">TikTok Shop &amp; Tokopedia · @modifin.id · freelance, daring</p>
+          <ul class="plain">
+            <li>Merencanakan dan memproduksi video review produk dengan hook diskon dan promo.</li>
+            <li>Menyeleksi produk berdasarkan tren pasar dan preferensi audiens.</li>
+            <li>Mengevaluasi tayangan, klik, dan konversi untuk memperbaiki konten berikutnya.</li>
+          </ul>
+          <p class="small muted">Aktivitas ini terpisah dari pekerjaan di Twin Mart.</p>
+        </div>
+      </li>
       <li>
         <p class="when">Sep 2026 – Nov 2026</p>
         <div>
@@ -184,21 +310,7 @@
             <li>Menjalankan operasional harian toko, termasuk transaksi penjualan dan pelayanan pelanggan.</li>
             <li>Mencatat, menata, dan merotasi stok barang agar produk tetap tersedia.</li>
             <li>Mengamati pola belanja harian sebagai bahan evaluasi prioritas pengadaan barang.</li>
-            <li>Menangani kendala operasional di lapangan secara mandiri.</li>
           </ul>
-        </div>
-      </li>
-      <li>
-        <p class="when">Agu 2025 – sekarang</p>
-        <div>
-          <h3>Affiliate Marketer &amp; Digital Content Creator</h3>
-          <p class="org">TikTok Shop &amp; Tokopedia · freelance, daring</p>
-          <ul class="plain">
-            <li>Merencanakan dan memproduksi konten video produk untuk promosi afiliasi.</li>
-            <li>Menyeleksi produk berdasarkan tren pasar dan preferensi audiens.</li>
-            <li>Mengevaluasi tayangan, klik, dan konversi untuk memperbaiki konten berikutnya.</li>
-          </ul>
-          <p class="small muted">Aktivitas ini terpisah dari pekerjaan di Twin Mart.</p>
         </div>
       </li>
       <li>
@@ -208,8 +320,8 @@
           <p class="org">Sekretariat Daerah Kota Banda Aceh</p>
           <ul class="plain">
             <li>Membantu administrasi surat-menyurat: mencetak, menstempel, menggandakan, dan mengantarkan surat antarbagian.</li>
-            <li>Membantu pengarsipan dokumen, dokumentasi foto kegiatan, dan kebutuhan logistik kantor.</li>
-            <li>Mempelajari alur kerja birokrasi dan standar pelayanan publik, lalu mencatatnya dalam logbook harian dan laporan magang.</li>
+            <li>Membantu pengarsipan, dokumentasi foto kegiatan, dan logistik kantor.</li>
+            <li>Mempelajari alur kerja birokrasi dan pelayanan publik, tercatat dalam logbook harian dan laporan magang.</li>
           </ul>
         </div>
       </li>
@@ -219,10 +331,9 @@
           <h3>KPM Tematik Kebencanaan, Gelombang I</h3>
           <p class="org">LP2M UIN Ar-Raniry · Gampong Meunasah Lhok, Meureudu, Pidie Jaya</p>
           <ul class="plain">
-            <li>Bertugas selama 22 hari bersama tim 20 mahasiswa di wilayah terdampak bencana hidrometeorologi.</li>
-            <li>Membersihkan rumah warga terdampak banjir, membagikan donasi, dan ikut gotong royong di fasilitas umum.</li>
-            <li>Mendampingi kegiatan belajar anak di MIN 1 Pidie Jaya dan SD Negeri 2 Meureudu.</li>
-            <li>Mendapat nilai akhir 97 (sertifikat Nomor 337/Un.08/KPM-TMT/PP.06/03/2026).</li>
+            <li>Bertugas 22 hari bersama tim 20 mahasiswa di wilayah terdampak bencana hidrometeorologi.</li>
+            <li>Membersihkan rumah warga terdampak banjir, membagikan donasi, dan ikut gotong royong.</li>
+            <li>Mendampingi kegiatan belajar anak di MIN 1 Pidie Jaya dan SD Negeri 2 Meureudu. Nilai akhir 97.</li>
           </ul>
         </div>
       </li>
@@ -230,25 +341,25 @@
   </div>
 </section>
 
-<section id="pendidikan">
+<section id="pendidikan" class="band">
   <div class="wrap">
     <div class="sec-head"><p class="label">Pendidikan</p><div><h2>Pendidikan</h2></div></div>
     <ol class="xp">
-      <li><p class="when">2022 – 2026</p><div><h3>S1 Ilmu Ekonomi</h3><p class="org">Fakultas Ekonomi dan Bisnis Islam, UIN Ar-Raniry Banda Aceh · IPK 3,48 / 4,00</p></div></li>
+      <li><p class="when">2022 – 2026</p><div><h3>S1 Ilmu Ekonomi</h3><p class="org">Fakultas Ekonomi dan Bisnis Islam, UIN Ar-Raniry Banda Aceh · IPK 3,48 / 4,00</p><p class="small">Relevan untuk digital marketing: analisis pasar, perilaku konsumen, dan pengolahan data.</p></div></li>
       <li><p class="when">2019 – 2021</p><div><h3>MA Swasta Al-Muslimun</h3><p class="org">Lhoksukon, Aceh Utara · nilai akhir 96</p></div></li>
     </ol>
   </div>
 </section>
 
-<section id="sertifikat" class="band">
+<section id="sertifikat">
   <div class="wrap">
-    <div class="sec-head"><p class="label">Sertifikat</p><div><h2>Sertifikat &amp; pelatihan</h2><p class="lead">Semua sertifikat di bawah ini bukan sertifikasi pemrograman. Isinya ditulis sesuai dokumen aslinya.</p></div></div>
+    <div class="sec-head"><p class="label">Sertifikat</p><div><h2>Sertifikat &amp; pelatihan</h2><p class="lead">Ditulis sesuai dokumen aslinya. Tidak ada sertifikasi pemrograman.</p></div></div>
     <div class="certs">
-      <article class="cert"><img src="assets/img/sertifikat-ptipd.webp" width="900" height="635" alt="Sertifikat Kompetensi Komputer UPT PTIPD UIN Ar-Raniry atas nama Afdhal" loading="lazy"><h3>Sertifikat Kompetensi Komputer</h3><p>UPT PTIPD UIN Ar-Raniry · 14 Juli 2026 · kompeten mengoperasikan Google Docs dan Google Sheets</p></article>
-      <article class="cert"><img src="assets/img/sertifikat-toefl-ldc.webp" width="900" height="636" alt="Hasil Prediction Test for the TOEFL atas nama Afdhal" loading="lazy"><h3>Prediction Test for the TOEFL®</h3><p>Language Development Center UIN Ar-Raniry · 20 Mei 2026 · skor 400</p></article>
-      <article class="cert"><img src="assets/img/sertifikat-kpm-tematik.webp" width="900" height="636" alt="Sertifikat KPM Tematik Kebencanaan atas nama Afdhal" loading="lazy"><h3>KPM Tematik Kebencanaan</h3><p>UIN Ar-Raniry · 16 Maret 2026 · 22 hari, nilai 97</p></article>
-      <article class="cert"><img src="assets/img/sertifikat-mahad-al-jamiah.webp" width="900" height="637" alt="Sertifikat kelulusan Ma'had Al-Jami'ah atas nama Afdhal" loading="lazy"><h3>Program Ma'had Al-Jami'ah dan Asrama</h3><p>UPT Ma'had Al-Jami'ah UIN Ar-Raniry · Angkatan XII Gelombang 6, TA Genap 2024/2025 · status kelulusan: Baik</p></article>
-      <article class="cert"><img src="assets/img/sertifikat-guest-lecture-microtakaful.webp" width="900" height="636" alt="Sertifikat partisipasi International Guest Lecture Microtakaful atas nama Afdhal" loading="lazy"><h3>International Guest Lecture: Microtakaful</h3><p>International Programme FEBI UIN Ar-Raniry · 26 September 2023 · peserta</p></article>
+      <article class="cert"><img src="assets/img/sertifikat-ptipd.webp" width="900" height="635" alt="Sertifikat Kompetensi Komputer UPT PTIPD UIN Ar-Raniry" loading="lazy"><h3>Sertifikat Kompetensi Komputer</h3><p>UPT PTIPD UIN Ar-Raniry · 14 Juli 2026 · kompeten mengoperasikan Google Docs dan Google Sheets</p></article>
+      <article class="cert"><img src="assets/img/sertifikat-toefl-ldc.webp" width="900" height="636" alt="Hasil Prediction Test for the TOEFL" loading="lazy"><h3>Prediction Test for the TOEFL®</h3><p>Language Development Center UIN Ar-Raniry · 20 Mei 2026 · skor 400</p></article>
+      <article class="cert"><img src="assets/img/sertifikat-kpm-tematik.webp" width="900" height="636" alt="Sertifikat KPM Tematik Kebencanaan" loading="lazy"><h3>KPM Tematik Kebencanaan</h3><p>UIN Ar-Raniry · 16 Maret 2026 · 22 hari, nilai 97</p></article>
+      <article class="cert"><img src="assets/img/sertifikat-mahad-al-jamiah.webp" width="900" height="637" alt="Sertifikat Ma'had Al-Jami'ah" loading="lazy"><h3>Program Ma'had Al-Jami'ah dan Asrama</h3><p>UPT Ma'had Al-Jami'ah UIN Ar-Raniry · TA Genap 2024/2025 · status kelulusan: Baik</p></article>
+      <article class="cert"><img src="assets/img/sertifikat-guest-lecture-microtakaful.webp" width="900" height="636" alt="Sertifikat International Guest Lecture Microtakaful" loading="lazy"><h3>International Guest Lecture: Microtakaful</h3><p>International Programme FEBI UIN Ar-Raniry · 26 September 2023 · peserta</p></article>
     </div>
   </div>
 </section>
@@ -258,13 +369,14 @@
     <p class="label">Kontak</p>
     <div>
       <h2>Mari berdiskusi</h2>
-      <p class="lead">Saya terbuka untuk interview dan siap mendemokan prototype Harum Jaya 2026 secara langsung, termasuk halaman-halaman yang tidak ada di screenshot.</p>
+      <p class="lead">Saya terbuka untuk interview dan siap mendemokan prototype website serta presentasi rencana Instagram secara langsung.</p>
       <ul class="contact-list">
+        <li><span class="label">WhatsApp</span><a href="https://wa.me/6281370362452" target="_blank" rel="noopener">0813-7036-2452</a><button class="copy" type="button" data-copy="081370362452">Salin</button></li>
         <li><span class="label">Email</span><a href="mailto:afdhal172004@gmail.com">afdhal172004@gmail.com</a><button class="copy" type="button" data-copy="afdhal172004@gmail.com">Salin</button></li>
+        <li><span class="label">TikTok</span><span class="v">@modifin.id</span></li>
         <li><span class="label">Lokasi</span><span class="v">Banda Aceh, Aceh</span></li>
-        <li><span class="label">Dokumen</span><a href="https://drive.google.com/drive/folders/1wiqInwtiisKpLvLxgm5ldBmBSSnZKqB8" target="_blank" rel="noopener">Folder portofolio (Google Drive)</a></li>
       </ul>
-      <div class="btns"><a class="btn btn--light" href="files/CV_Afdhal.pdf" download>Unduh CV (PDF)</a></div>
+      <div class="btns"><a class="btn btn--light" href="files/CV_Afdhal.pdf" download>Unduh CV (PDF)</a><a class="btn btn--ghost" href="https://wa.me/6281370362452" target="_blank" rel="noopener">Chat WhatsApp</a></div>
     </div>
   </div>
 </section>
@@ -277,4 +389,3 @@
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>
-
