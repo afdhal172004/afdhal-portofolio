@@ -55,15 +55,15 @@ PDF portofolio dibuat dari `sumber_pdf/portofolio.html`, lalu dicetak ke A4 deng
 
 Parameter `fokus` mengubah headline dan urutan bagian lewat atribut `data-fokus` di elemen `<html>`, tanpa halaman duplikat.
 
-## Informasi yang masih perlu dilengkapi atau dikonfirmasi
+## Informasi yang masih perlu dilengkapi
 
-1. **Peran di TAYA.** Pemilik produk adalah Arifantaya. Pastikan rumusan "menyusun materi promosi" sudah sesuai. Kalau poster dan packshot dibuat dengan bantuan AI, sebutkan.
-2. **Instagram @pt.harumjaya.** Tambahkan 2–3 gambar dari presentasi rencana Instagram jika ingin bagian itu lebih visual.
-3. **CV.** Samakan tanggal sertifikat PTIPD (14 Juli 2026) dan nama instansi PKL (Sekretariat Daerah Kota Banda Aceh), lalu tambahkan Canva, CapCut, dan akun @modifin.id.
-4. **LinkedIn.** Belum ada. Tambahkan di bagian Kontak jika sudah dibuat.
+1. **Foto KPM dan foto profil profesional.** Akan ditambahkan setelah diunggah.
+2. **LinkedIn.** Belum ada.
+3. **CV.** Samakan dengan portofolio: tanggal PTIPD (14 Juli 2026), nama instansi PKL, Canva, CapCut, dan Google Flow. Akun TikTok affiliate tidak dicantumkan di kontak.
 
 ## Catatan kejujuran
 
 - Proyek Harum Jaya 2026 adalah personal project berupa prototype lokal yang belum dideploy. Kode temanya ditulis oleh asisten AI (Claude) berdasarkan brief, aturan, dan tinjauan Afdhal. Pembagian peran ini dicantumkan terbuka di studi kasus.
-- Semua foto di screenshot Harum Jaya adalah ilustrasi DEMO, bukan dokumentasi asli perusahaan.
+- Semua foto di screenshot Harum Jaya dan di template Instagram adalah ilustrasi DEMO (Google Flow), bukan dokumentasi asli perusahaan.
+- Sebagian visual TAYA dan konten TikTok affiliate dibuat dengan bantuan Google Flow (AI).
 - Tidak ada angka penjualan, komisi, pengikut, atau statistik performa yang diklaim.
