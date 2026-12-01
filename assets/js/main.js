@@ -64,3 +64,64 @@
     if (a.getAttribute('data-f') === f) a.setAttribute('aria-current', 'true');
   });
 })();
+
+// Animasi: kemunculan saat digulir, bilah tumbuh, hitung angka, bilah kemajuan baca.
+(function () {
+  var root = document.documentElement;
+  if (!root.classList.contains('js')) return;
+
+  var bar = document.createElement('div');
+  bar.className = 'read-bar'; bar.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(bar);
+  var head = document.querySelector('.site-head');
+  var tick = false;
+  function onScroll() {
+    if (tick) return; tick = true;
+    requestAnimationFrame(function () {
+      var h = root.scrollHeight - innerHeight;
+      bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, scrollY / h) : 0) + ')';
+      if (head) head.classList.toggle('scrolled', scrollY > 8);
+      tick = false;
+    });
+  }
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  if (!('IntersectionObserver' in window)) { root.classList.remove('js'); return; }
+
+  var sel = '.sec-head, .lead, .roles > div, .skills > *, .certs > *, h3, .tbl-wrap, .sk-audit > div, .sk-two > div, .sk-road > div, .ig-plan > *, .ig-tpl figure, .ig-audit > *, .ig-ba > *, .vids > *, .doc-row figure, .doc-main, .feature .wrap > *, .contact .wrap > *, .sk-bars, details, .band .wrap > p';
+  var els = Array.prototype.slice.call(document.querySelectorAll('main ' + sel));
+  els = els.filter(function (e) { return !e.closest('.hero') && !e.closest('.rv') || e.classList.contains('sk-bars'); });
+  els.forEach(function (e) {
+    e.classList.add('rv');
+    if (e.matches('.ig-tpl figure, .doc-row figure, .doc-main, .vids > *')) e.classList.add('rv-img');
+    var idx = Array.prototype.indexOf.call(e.parentNode.children, e);
+    e.style.setProperty('--d', Math.min(idx, 5) * 0.09 + 's');
+  });
+  document.querySelectorAll('.sk-bars').forEach(function (b) {
+    b.querySelectorAll('.sk-track').forEach(function (t, i) { t.firstElementChild && t.firstElementChild.style.setProperty('--i', i); });
+  });
+
+  function count(el) {
+    var raw = el.textContent, m = raw.match(/[\d.,]+/);
+    if (!m) return;
+    var n = parseFloat(m[0].replace(/\./g, '').replace(',', '.'));
+    if (isNaN(n)) return;
+    var suffix = raw.slice(m.index + m[0].length), t0 = null, dur = 1400;
+    function step(t) {
+      if (t0 === null) t0 = t;
+      var k = Math.min(1, (t - t0) / dur), v = Math.round(n * (1 - Math.pow(1 - k, 3)));
+      el.textContent = v.toLocaleString('id-ID') + suffix;
+      if (k < 1) requestAnimationFrame(step); else el.textContent = raw;
+    }
+    requestAnimationFrame(step);
+  }
+
+  var io2 = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      var e = en.target; e.classList.add('in'); io2.unobserve(e);
+      if (e.matches('.sk-bars')) e.querySelectorAll('b').forEach(count);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  els.forEach(function (e) { io2.observe(e); });
+})();

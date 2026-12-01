@@ -13,6 +13,7 @@
 <script>
   // Fokus peran dari ?fokus=web|konten|marketing (dipasang sebelum tampil agar tidak berkedip)
   (function () { try { var f = new URLSearchParams(location.search).get('fokus'); if (/^(web|konten|marketing)$/.test(f)) document.documentElement.setAttribute('data-fokus', f); } catch (e) {} })();
+  (function () { try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js'); } catch (e) {} })();
 </script>
 <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
@@ -30,7 +31,7 @@
         <li><a href="#tentang">Tentang</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#proyek">Web</a></li>
-        <li><a href="#instagram">Instagram</a></li>
+        <li><a href="#surak">Media sosial</a></li>
         <li><a href="#konten">Konten</a></li>
         <li><a href="#pengalaman">Pengalaman</a></li>
         <li><a href="#sertifikat">Sertifikat</a></li>
@@ -131,7 +132,7 @@
       </div>
       <div>
         <h3>Tools</h3>
-        <ul class="tags"><li>Canva</li><li>CapCut</li><li>Google Flow (AI)</li><li>WordPress</li><li>Claude (asisten AI)</li><li>Google Docs &amp; Google Sheets</li><li>Microsoft Office</li></ul>
+        <ul class="tags"><li>Canva</li><li>CapCut</li><li>Google Flow (AI)</li><li>Microsoft Word, Excel, PowerPoint</li><li>EViews</li><li>SPSS</li><li>Google Drive, Docs, Sheets, Slides</li><li>Google Calendar &amp; Meet</li><li>Email</li><li>Claude, ChatGPT, Gemini</li><li>WordPress</li><li>GitHub &amp; Netlify</li></ul>
       </div>
       <div>
         <h3>Professional Skills</h3>
@@ -192,6 +193,139 @@
       </div>
     </div>
     <div class="btns"><a class="btn btn--light arrow" href="studi-kasus-harum-jaya.html">Baca studi kasus lengkap</a></div>
+  </div>
+</section>
+
+<section id="surak" class="band">
+  <div class="wrap">
+    <div class="sec-head"><p class="label">Proyek media sosial</p><div>
+      <h2>Rencana pengembangan media sosial Surak News</h2>
+      <div class="status" style="color:var(--red)"><span>Konsep</span><span>Belum diterapkan</span><span>Bukan materi resmi</span></div>
+      <p class="lead">Rencana 90 hari untuk media berita Surak News (Instagram, TikTok, Halaman Facebook, dan Saluran WhatsApp), disusun dari pengamatan profil publik per 1 Desember 2026. Presentasi lengkapnya 19 slide dan disusun bersama asisten AI (Claude) dari arahan dan tinjauan saya.</p>
+    </div></div>
+
+    <div class="sk-audit">
+      <div>
+        <p class="num-l">Audit TikTok · 12 unggahan terakhir</p>
+        <h3>Berita lokal Aceh ditonton sekitar 14 kali lebih banyak</h3>
+        <div class="sk-bars">
+          <div><p>Berita lokal Aceh <b>7.279</b> rata-rata tayangan</p><div class="sk-track"><span style="width:100%"></span></div></div>
+          <div><p>Berita nasional <b>529</b> rata-rata tayangan</p><div class="sk-track"><span class="nas" style="width:7.3%"></span></div></div>
+        </div>
+        <p class="small muted">Rata-rata lokal ikut terdorong satu video viral (33.200 tayangan). Sumber: profil publik @surak.id, dilihat 1 Desember 2026. Karena itu porsi konten lokal diusulkan naik menjadi 60%, bukan 100%.</p>
+      </div>
+      <div>
+        <p class="num-l">Temuan pada tampilan</p>
+        <ul class="plain">
+          <li><b>Judul:</b> gaya huruf kapital dan font tidak seragam antar template.</li>
+          <li><b>Thumbnail:</b> kartu judul tertutup tombol dan caption TikTok.</li>
+          <li><b>Ejaan:</b> kata tugas berhuruf kapital, tanda koma hilang, “Foto : Ist”.</li>
+          <li><b>Bio:</b> teks Instagram dan TikTok berbeda, tagar terputus spasi.</li>
+        </ul>
+        <p class="small muted">Template yang sudah ada dipertahankan dan dijadikan sistem, bukan diganti.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:48px">Contoh koreksi</h3>
+    <div class="tbl-wrap"><table>
+      <tr><th>Sebelum</th><th>Sesudah</th><th>Alasan</th></tr>
+      <tr><td style="white-space:normal;font-weight:400">Gempa Magnitudo 5,9 Guncang Aceh Jaya, Terasa Hingga Aceh Besar</td><td>Gempa Magnitudo 5,9 Guncang Aceh Jaya, Terasa hingga Aceh Besar</td><td>Kata tugas ditulis huruf kecil</td></tr>
+      <tr><td style="white-space:normal;font-weight:400">Buntut Pesta Sabu 120 Napi Rutan Depok Dipindah ke Nusakambangan</td><td>Buntut Pesta Sabu, 120 Napi Rutan Depok Dipindah ke Nusakambangan</td><td>Koma agar tidak terbaca “Sabu 120”</td></tr>
+      <tr><td style="white-space:normal;font-weight:400">Dinas Syariat Islam dan Pendidikan Didorong Terlibat Program Nasional Kemenag</td><td>Dinas Syariat Islam dan Pendidikan Didorong Terlibat dalam Program Nasional Kemenag</td><td>“Terlibat” butuh kata depan “dalam”</td></tr>
+      <tr><td style="white-space:normal;font-weight:400">REKAMAN CCTV | DETIK-DETIK PERAMPOKAN TOKO EMAS…</td><td>Rekaman CCTV: Detik-Detik Perampokan Toko Emas…</td><td>Samakan gaya dengan template lain</td></tr>
+    </table></div>
+    <p class="small muted">Contoh diambil dari unggahan publik Surak News.</p>
+
+    <div class="sk-two sk-two--top">
+      <div>
+        <h3>Pilar konten</h3>
+        <p class="muted">Tetap media berita umum, dengan berita Aceh sebagai keunggulan. Tiga pilar oranye adalah konten lokal Aceh dengan total 60%.</p>
+        <div class="sk-bars pilar">
+          <div><p>Peristiwa &amp; hukum lokal <b>30%</b></p><div class="sk-track"><span style="width:100%"></span></div></div>
+          <div><p>Warga &amp; acara Aceh <b>20%</b></p><div class="sk-track"><span style="width:66.7%"></span></div></div>
+          <div><p>Pemerintahan &amp; keagamaan Aceh <b>10%</b></p><div class="sk-track"><span style="width:33.3%"></span></div></div>
+          <div><p>Nasional &amp; internasional <b>25%</b></p><div class="sk-track"><span class="nas" style="width:83.3%"></span></div></div>
+          <div><p>Edukasi &amp; cek fakta <b>15%</b></p><div class="sk-track"><span class="nas" style="width:50%"></span></div></div>
+        </div>
+        <p class="small muted">Berita nasional dipilih yang berdampak langsung ke Aceh. Porsi dapat disesuaikan dengan kebijakan redaksi.</p>
+      </div>
+      <div>
+        <h3>Rumus caption lima bagian</h3>
+        <ol class="steps">
+          <li><b>1 · Judul</b>Huruf kapital, maksimal 15 kata.</li>
+          <li><b>2 · Lead</b>Siapa, apa, di mana, kapan. Maksimal 3 kalimat.</li>
+          <li><b>3 · Isi</b>Latar dan kelanjutan, 1–2 paragraf pendek, kutipan narasumber.</li>
+          <li><b>4 · Ajakan</b>“Baca selengkapnya di mediasurak.id (tautan di bio).”</li>
+          <li><b>5 · Kredit &amp; tagar</b>“Foto: Istimewa” atau sumber, lalu 3–5 tagar: #SurakNews + wilayah + topik.</li>
+        </ol>
+        <p class="small muted">Agar semua admin menulis dengan gaya yang sama.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:48px">Usulan bio profesional</h3>
+    <p class="muted">Pesan inti sama di semua kanal, panjangnya disesuaikan batas karakter tiap platform. Bio saat ini berbeda antara Instagram dan TikTok, tagarnya terputus spasi, dan campur bahasa (“update”, “Follow”).</p>
+    <div class="tbl-wrap"><table>
+      <tr><th>Platform</th><th>Usulan</th><th>Karakter</th></tr>
+      <tr><td>Instagram (nama profil)</td><td style="white-space:normal">Surak News | Berita Aceh &amp; Nasional</td><td>35 / 64</td></tr>
+      <tr><td>Instagram (bio)</td><td style="white-space:normal">Berita Sumber Rakyat · Aceh, nasional, dan dunia: cepat, akurat, relevan. · #BudayakanBacaSampaiHabis · Berita lengkap hari ini (tautan mediasurak.id)</td><td>144 / 150</td></tr>
+      <tr><td>TikTok</td><td style="white-space:normal">Berita Sumber Rakyat · Aceh, nasional, dunia. · Baca lengkap di mediasurak.id</td><td>75 / 80</td></tr>
+      <tr><td>Facebook (Intro)</td><td style="white-space:normal">Berita Sumber Rakyat: Aceh, nasional, dan dunia. Cepat, akurat, relevan. Baca di mediasurak.id</td><td>94 / 101</td></tr>
+      <tr><td>Saluran WhatsApp</td><td style="white-space:normal">Surak News — Berita Sumber Rakyat: Aceh, nasional, dan dunia. Ringkasan berita setiap pagi pukul 06.30 dan kabar penting saat terjadi.</td><td>—</td></tr>
+    </table></div>
+    <p class="small muted">Tanda “·” berarti pindah baris. Nama profil Instagram ikut terbaca di pencarian, sehingga “Berita Aceh” membantu akun ditemukan.</p>
+
+    <h3 style="margin-top:48px">Jadwal harian (WIB)</h3>
+    <p class="muted">Empat jam tayang mengikuti kebiasaan pembaca: pagi untuk ringkasan, siang dan malam di jam istirahat. Jadwal dicek ulang dengan data insight di bulan ketiga.</p>
+    <div class="tbl-wrap"><table>
+      <tr><th>Jam</th><th>Instagram</th><th>TikTok</th><th>Facebook</th><th>WhatsApp</th></tr>
+      <tr><td>06.30</td><td style="white-space:normal">Story ringkasan</td><td>–</td><td style="white-space:normal">Tautan berita pagi</td><td style="white-space:normal">Surak Pagi (5 berita)</td></tr>
+      <tr><td>12.00</td><td style="white-space:normal">Carousel lokal</td><td style="white-space:normal">Video lokal</td><td style="white-space:normal">Tautan + foto</td><td>–</td></tr>
+      <tr><td>17.00</td><td style="white-space:normal">Reels peristiwa / viral</td><td style="white-space:normal">Video viral / peristiwa</td><td style="white-space:normal">Video pendek</td><td>–</td></tr>
+      <tr><td>19.30</td><td style="white-space:normal">Reels / carousel nasional</td><td style="white-space:normal">Video nasional</td><td style="white-space:normal">Tautan berita malam</td><td>–</td></tr>
+      <tr><td>Kapan saja</td><td style="white-space:normal">Story breaking</td><td style="white-space:normal">Video breaking</td><td style="white-space:normal">Tautan breaking</td><td style="white-space:normal">Breaking (maks. 3 per hari)</td></tr>
+    </table></div>
+
+    <div class="sk-two">
+      <div>
+        <h3>Satu file, empat caption</h3>
+        <p class="muted">Satu berita dibuat sekali sebagai foto 4:5 atau video 9:16, lalu diunggah ke empat kanal. Yang berbeda hanya caption dan perannya.</p>
+        <dl class="ig-dl">
+          <div><dt>Instagram</dt><dd>Etalase merek. Caption lengkap 5W1H, tagar, arahkan ke tautan di bio.</dd></div>
+          <div><dt>TikTok</dt><dd>Jangkauan anak muda. Caption 1–2 kalimat dan tagar.</dd></div>
+          <div><dt>Facebook</dt><dd>Pengirim klik ke website. Tautan bisa diklik, ditutup dengan pertanyaan.</dd></div>
+          <div><dt>WhatsApp</dt><dd>Notifikasi berita penting. 2–3 baris dan tautan, tanpa tagar.</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3>Alur kerja redaksi</h3>
+        <ol class="steps">
+          <li><b>Membuat</b>Judul maksimal 12 kata, lead 5W1H, foto dengan kredit, template sesuai platform.</li>
+          <li><b>Memeriksa</b>Cocokkan nama, jabatan, tanggal, dan angka ke sumber; cek ejaan.</li>
+          <li><b>Mengoreksi</b>Tandai kesalahan dengan catatan; pakai bahasa netral.</li>
+          <li><b>Memperbaiki</b>Terapkan koreksi, ekspor ulang, jadwalkan. Jika salah setelah tayang, beri ralat di komentar.</li>
+        </ol>
+        <p class="small muted">Usulan berdasarkan praktik umum redaksi, bukan SOP resmi Surak News.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:48px">Roadmap 90 hari</h3>
+    <div class="sk-road">
+      <div><p class="num-l">Bulan 1 · Desember · Rapikan</p><p>Seragamkan bio dan tautan, perbarui template TikTok dan Reels, terapkan daftar periksa, aktifkan Saluran WhatsApp bila belum ada.</p></div>
+      <div><p class="num-l">Bulan 2 · Januari · Tumbuh</p><p>Jadwal harian penuh, seri rutin “Surak Pagi” dan “Cek Fakta Jumat”, uji dua gaya hook video per minggu.</p></div>
+      <div><p class="num-l">Bulan 3 · Februari · Ukur</p><p>Evaluasi 10 konten teratas per platform, perbanyak format yang berhasil, laporkan hasil ke redaksi.</p></div>
+    </div>
+
+    <h3 style="margin-top:48px">Usulan target sampai 28 Februari 2027</h3>
+    <div class="tbl-wrap"><table>
+      <tr><th>Indikator</th><th>Saat ini</th><th>Usulan target</th></tr>
+      <tr><td>Pengikut Instagram</td><td>987</td><td>2.500</td></tr>
+      <tr><td>Pengikut TikTok</td><td>994</td><td>5.000</td></tr>
+      <tr><td>Rata-rata tayangan TikTok per video</td><td>±4.400</td><td>8.000</td></tr>
+      <tr><td>Pengikut Halaman Facebook</td><td>Data menyusul</td><td>+1.000</td></tr>
+      <tr><td>Pengikut Saluran WhatsApp</td><td>Data menyusul</td><td>500</td></tr>
+      <tr><td>Salah judul lolos tayang</td><td>Masih ada</td><td>0 per minggu</td></tr>
+    </table></div>
+    <p class="small muted">Ini target usulan, bukan hasil yang sudah dicapai, dan dievaluasi tiap akhir bulan. Rata-rata tayangan TikTok saat ini dipengaruhi satu video viral 33 ribu tayangan. Data pengikut dari profil publik, dilihat 1 Desember 2026.</p>
   </div>
 </section>
 
