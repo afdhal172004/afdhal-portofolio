@@ -391,3 +391,18 @@ html[data-fokus="marketing"] #skills { order: 8; }
   .js .sk-bars .sk-track span { transform: none !important; }
   .read-bar { display: none; }
 }
+
+/* ===== Proses desain visual (di atas latar navy) ===== */
+.mm { border-top: 1px solid rgba(255,255,255,.18); margin-top: 32px; padding-top: 24px; }
+.mm h3 { margin-top: 0; }
+.mm-lead { color: var(--on-navy-muted); max-width: var(--read); margin: 0 0 20px; }
+.mm-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
+.mm-grid > div { border-top: 2px solid var(--red); padding-top: 12px; min-width: 0; }
+.mm-grid h4 { margin: 0 0 6px; font-size: .95rem; color: var(--on-navy); }
+.mm-grid p { margin: 0; font-size: .88rem; color: var(--on-navy-muted); }
+.mm-link { margin: 22px 0 0; color: var(--on-navy-muted); max-width: var(--read); }
+.mm-link a { color: var(--on-navy); }
+@media (max-width: 1000px) { .mm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .mm-grid { grid-template-columns: 1fr; } }
+.contact-list a { overflow-wrap: anywhere; }
+.contact .btns { flex-wrap: wrap; }

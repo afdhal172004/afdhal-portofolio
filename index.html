@@ -67,6 +67,7 @@
       <a class="btn btn--fill arrow" href="#proyek" data-v="semua web">Lihat Proyek</a>
       <a class="btn btn--fill arrow" href="#konten" data-v="konten marketing">Lihat Karya Konten</a>
       <a class="btn btn--line" href="files/CV_Afdhal.pdf" download>Unduh CV (PDF)</a>
+      <a class="btn btn--line" href="https://drive.google.com/drive/folders/1wiqInwtiisKpLvLxgm5ldBmBSSnZKqB8" target="_blank" rel="noopener">Arsip dokumen (Google Drive)</a>
     </div>
     <div class="fokus-switch" aria-label="Pilih fokus peran">
       <span class="label">Pilih fokus</span>
@@ -109,7 +110,7 @@
       <h2>Latar ekonomi, praktik digital</h2>
       <p>Saya menyelesaikan S1 Ilmu Ekonomi di Fakultas Ekonomi dan Bisnis Islam UIN Ar-Raniry Banda Aceh (2022–2026). Dari kuliah dan pekerjaan, saya terbiasa melihat sesuatu dari sisi kebutuhan: apa yang dicari pelanggan, informasi apa yang perlu mudah ditemukan, dan pesan apa yang membuat orang tertarik.</p>
       <p>Pengalaman praktik saya beragam. Saya pernah melayani pelanggan dan mengelola stok di toko ritel, memproduksi konten video afiliasi, mengurus administrasi dan dokumentasi di Sekretariat Daerah Kota Banda Aceh, bertugas di KPM kebencanaan, dan menyusun materi promosi UMKM.</p>
-      <p>Saya belajar dengan mengerjakan proyek nyata: mengaudit yang sudah ada, menetapkan aturan yang jelas, lalu mengerjakan dan menguji hasilnya. Untuk pekerjaan teknis seperti kode tema WordPress, saya bekerja bersama asisten AI dan menuliskan pembagian perannya secara terbuka. Saya tidak berlatar Teknik Informatika atau desain, jadi saya menunjukkan kemampuan lewat hasil kerja.</p>
+      <p>Tiga hal yang saya bawa: <b>ketelitian</b> pada detail (nama, angka, ejaan, tata letak), <b>kemampuan membaca kebutuhan audiens</b> dari latar ilmu ekonomi, dan <b>belajar cepat</b> dengan langsung mengerjakan: mengaudit yang sudah ada, menetapkan aturan yang jelas, lalu membuat dan menguji hasilnya. Asisten AI saya pakai sebagai alat kerja, dan pembagian perannya saya tuliskan di setiap proyek.</p>
     </div>
   </div>
 </section>
@@ -152,7 +153,7 @@
     <div class="sec-head"><p class="label">Proyek web</p><div>
       <h2>Harum Jaya 2026: redesign tema WordPress</h2>
       <div class="status"><span>Personal project</span><span>Prototype lokal</span><span>Belum dideploy</span><span>Dibantu AI</span></div>
-      <p class="lead">Prototype tema WordPress baru yang mengambil PT Harum Jaya, perusahaan konstruksi dan LPK di Banda Aceh, sebagai objek studi. Ini bukan proyek resmi perusahaan, dan saya bukan karyawan atau vendor PT Harum Jaya.</p>
+      <p class="lead">Prototype tema WordPress yang mengambil PT Harum Jaya, perusahaan konstruksi dan LPK di Banda Aceh, sebagai objek studi. Ini proyek pribadi, bukan pekerjaan resmi perusahaan. Fokusnya dua: tampilan dan alur informasi yang rapi, serta tema yang siap diuji di staging.</p>
     </div></div>
 
     <figure class="video">
@@ -177,17 +178,29 @@
       <div><dt>Peran saya</dt><dd>Brief, aturan data, audit, aset visual, tinjauan, dan video walkthrough. Kode tema ditulis oleh Claude berdasarkan brief tersebut.</dd></div>
     </dl>
 
+    <div class="mm">
+      <h3>Proses desain visual dan multimedia</h3>
+      <p class="mm-lead">Prototype ini tidak hanya soal kode tema. Setiap keputusan tampilan dibuat dari audit situs lama, lalu diuji di desktop dan ponsel.</p>
+      <div class="mm-grid">
+        <div><h4>Tata letak</h4><p>Beranda disusun 14 bagian dengan satu pesan per bagian (layanan, proyek, keselamatan dan kualitas, pelatihan, dan lainnya). Sembilan menu utama dengan submenu menggantikan menu lama yang menumpuk.</p></div>
+        <div><h4>Tipografi</h4><p>Plus Jakarta Sans untuk judul dan Inter untuk teks, disimpan di server sendiri agar cepat dan konsisten. Hanya dua huruf, dengan tingkat judul yang tetap.</p></div>
+        <div><h4>Warna</h4><p>Navy, dark navy, putih, dan abu muda. Merah #C8102E hanya sebagai aksen; logo resmi tidak diubah.</p></div>
+        <div><h4>Aset gambar dan video</h4><p>30 ilustrasi dibuat dengan Google Flow, semuanya berlabel DEMO, lalu dikonversi ke WebP berukuran responsif. Video walkthrough 94 detik direkam dari prototype lokal.</p></div>
+        <div><h4>Tata letak responsif</h4><p>Diuji di lebar desktop dan ponsel tanpa scroll menyamping. Formulir, filter proyek, dan menu mobile ikut diuji.</p></div>
+      </div>
+      <p class="mm-link">Sistem visual yang sama (palet, dua huruf, aksen merah terbatas) dipakai pada <a href="#instagram">template Instagram Quiet Luxury Engineering</a>, sehingga web dan media sosial terlihat satu keluarga.</p>
+    </div>
+
     <div class="next">
-      <h3>Status dan langkah berikutnya</h3>
+      <h3>Dari prototype ke staging dan produksi</h3>
       <div class="tbl-wrap">
         <table>
-          <thead><tr><th scope="col">Bagian (masih DEMO)</th><th scope="col">Langkah di tahap staging atau produksi</th></tr></thead>
+          <thead><tr><th scope="col">Tahap</th><th scope="col">Yang dikerjakan</th></tr></thead>
           <tbody>
-            <tr><td>Formulir kontak, LPK, dan lamaran</td><td>Pasang plugin formulir dan SMTP, uji pengiriman ke email perusahaan, tambahkan anti-spam.</td></tr>
-            <tr><td>Tombol WhatsApp</td><td>Isi nomor resmi di konfigurasi tema; tombol langsung membuka chat.</td></tr>
-            <tr><td>Company profile PDF</td><td>Unggah file resmi ke Media Library dan tautkan ke tombol unduh.</td></tr>
-            <tr><td>Data proyek, sertifikat, dan angka</td><td>Ganti contoh DEMO dengan data dan foto asli setelah diverifikasi perusahaan.</td></tr>
-            <tr><td>Pengujian</td><td>Uji lintas browser, ukur performa (Lighthouse), lalu deploy setelah disetujui.</td></tr>
+            <tr><td>1 · Ganti aset DEMO</td><td>Ilustrasi, contoh proyek, sertifikat, dan angka diganti dengan foto serta data asli setelah diverifikasi perusahaan.</td></tr>
+            <tr><td>2 · Hubungkan fungsi</td><td>Formulir kontak, LPK, dan lamaran dengan plugin formulir, SMTP, dan anti-spam. Nomor WhatsApp resmi diisi di konfigurasi tema. Company profile PDF diunggah ke Media Library dan ditautkan ke tombol unduh.</td></tr>
+            <tr><td>3 · Pengujian</td><td>Uji lintas browser dan perangkat, uji pengiriman formulir ke email perusahaan, ukur performa dengan Lighthouse.</td></tr>
+            <tr><td>4 · Deploy</td><td>Dilakukan di staging dulu, lalu produksi setelah ada persetujuan tertulis dari perusahaan.</td></tr>
           </tbody>
         </table>
       </div>
@@ -297,14 +310,15 @@
         </dl>
       </div>
       <div>
-        <h3>Alur kerja redaksi</h3>
+        <h3>Dari ide sampai tayang</h3>
         <ol class="steps">
-          <li><b>Membuat</b>Judul maksimal 12 kata, lead 5W1H, foto dengan kredit, template sesuai platform.</li>
-          <li><b>Memeriksa</b>Cocokkan nama, jabatan, tanggal, dan angka ke sumber; cek ejaan.</li>
-          <li><b>Mengoreksi</b>Tandai kesalahan dengan catatan; pakai bahasa netral.</li>
-          <li><b>Memperbaiki</b>Terapkan koreksi, ekspor ulang, jadwalkan. Jika salah setelah tayang, beri ralat di komentar.</li>
+          <li><b>Menentukan sudut pandang</b>Pilih sisi yang paling dekat dengan pembaca. Data audit menunjukkan berita lokal Aceh paling banyak ditonton, jadi sudut lokal didahulukan.</li>
+          <li><b>Menyusun hook</b>Judul kartu maksimal 12 kata dan menyebut inti peristiwa; kalimat pembuka video langsung ke pokok berita, tanpa memancing.</li>
+          <li><b>Menulis dengan 5W1H</b>Lead menjawab siapa, apa, di mana, kapan, mengapa, dan bagaimana. Foto selalu diberi kredit.</li>
+          <li><b>Memeriksa fakta dan ejaan</b>Cocokkan nama, jabatan, tanggal, dan angka ke sumber; cek ejaan, kata tugas, dan tanda baca. Bahasa dijaga netral.</li>
+          <li><b>Menyesuaikan per kanal, lalu memperbaiki</b>Ekspor sesuai ukuran platform, tulis caption sesuai perannya, dan beri ralat di komentar jika ada yang salah setelah tayang.</li>
         </ol>
-        <p class="small muted">Usulan berdasarkan praktik umum redaksi, bukan SOP resmi Surak News.</p>
+        <p class="small muted">Berdasarkan praktik umum redaksi, bukan SOP resmi Surak News.</p>
       </div>
     </div>
 
@@ -334,7 +348,7 @@
     <div class="sec-head"><p class="label">Proyek media sosial</p><div>
       <h2>Rencana pengembangan Instagram @pt.harumjaya</h2>
       <div class="status" style="color:var(--red)"><span>Konsep</span><span>Belum diterapkan</span><span>Bukan proyek resmi</span><span>Foto = ilustrasi DEMO</span></div>
-      <p class="lead">Usulan pribadi berjudul <b>Quiet Luxury Engineering</b>: membuat akun perusahaan konstruksi terlihat lebih rapi dan berkelas tanpa mengganti identitasnya. Disusun dari pengamatan profil publik, lalu dikemas menjadi presentasi 17 slide.</p>
+      <p class="lead">Usulan pribadi berjudul <b>Quiet Luxury Engineering</b>: membuat akun perusahaan konstruksi terlihat lebih rapi dan berkelas tanpa mengganti identitasnya. Disusun dari pengamatan profil publik menjadi presentasi 17 slide, dengan sistem visual yang sama seperti <a href="#proyek">prototype website</a>.</p>
     </div></div>
 
     <div class="ig-audit">
@@ -390,7 +404,7 @@
           <li><b>Minggu 3:</b> mulai terbit sesuai pilar.</li>
           <li><b>Minggu 4:</b> evaluasi pengikut, jangkauan, simpan, dan klik WhatsApp, lalu sesuaikan.</li>
         </ol>
-        <p class="small muted">Target angka baru ditentukan setelah melihat data Insights perusahaan. Presentasi dan template disusun bersama asisten AI (Claude) dari arahan dan tinjauan saya.</p>
+        <p class="small muted">Target angka baru ditetapkan setelah data Insights tersedia. Disusun bersama Claude dari arahan dan tinjauan saya.</p>
       </div>
     </div>
   </div>
@@ -410,7 +424,8 @@
           <div><h4>Format</h4><p>Review produk: tampilkan barangnya, jelaskan manfaat, lalu detail produk (ukuran, isi, cara pakai).</p></div>
           <div><h4>Evaluasi</h4><p>Tayangan, klik, dan konversi dibaca di analitik untuk memilih produk dan hook berikutnya.</p></div>
         </div>
-        <p class="small muted">Tangkapan layar hanya menunjukkan aktivitas ini nyata. Saya tidak mengklaim jumlah penjualan atau komisi.</p>
+        <p>Urutan kerjanya sama setiap kali: mulai dari pertanyaan calon pembeli (ukuran, isi, cara pakai), tulis hook dan skrip, rekam dan sunting di CapCut, sesuaikan format per kanal (video vertikal, poster, katalog PDF), lalu baca hasilnya sebelum membuat konten berikutnya.</p>
+        <p class="small muted">Tangkapan layar menunjukkan aktivitas ini nyata. Angka penjualan dan komisi tidak saya cantumkan.</p>
       </div>
       <div>
         <div class="thumbs thumbs--2">
@@ -446,7 +461,7 @@
           <figure><video src="assets/video/taya-video-3.mp4" poster="assets/img/taya-video-3.webp" width="406" height="720" controls muted loop playsinline preload="none" aria-label="Video promosi TAYA Kelapa Jelly Batok"></video><figcaption>Batok</figcaption></figure>
           <figure><video src="assets/video/taya-video-2.mp4" poster="assets/img/taya-video-2.webp" width="406" height="720" controls muted loop playsinline preload="none" aria-label="Video promosi TAYA Kelapa Segar Original"></video><figcaption>Original</figcaption></figure>
         </div>
-        <p class="small muted" style="margin-top:10px">Video promosi per varian, diputar tanpa suara saat terlihat di layar. Tidak ada klaim angka penjualan.</p>
+        <p class="small muted" style="margin-top:10px">Video promosi per varian, diputar tanpa suara saat terlihat di layar.</p>
       </div>
     </article>
 
@@ -455,7 +470,7 @@
         <h3>Dokumentasi kegiatan lapangan</h3>
         <p class="muted small">KPM Tematik Kebencanaan, Pidie Jaya · PKL Sekretariat Daerah Kota Banda Aceh</p>
         <p>Saat KPM, saya bertugas 22 hari bersama tim 20 mahasiswa di Gampong Meunasah Lhok, Meureudu, untuk pendampingan masyarakat pascabanjir: membersihkan rumah warga, membagikan donasi, dan mendampingi kegiatan belajar anak. Saat PKL, saya membantu dokumentasi foto kegiatan kantor.</p>
-        <p>Pengalaman ini membiasakan saya mencatat siapa, apa, di mana, dan kapan. Itulah bahan dasar konten berita dan komunikasi publik.</p>
+        <p>Di PKL, kegiatan harian tercatat dalam logbook dan laporan magang, dan foto kegiatan kantor ikut didokumentasikan. Di KPM, saya bekerja dengan tim 20 mahasiswa, warga terdampak, dan anak-anak sekolah. Dua pengalaman ini melatih saya mencatat siapa, apa, di mana, dan kapan dengan runtut, lalu menyampaikannya dengan bahasa yang jelas kepada orang yang berbeda-beda. Itu bahan dasar konten berita dan komunikasi publik.</p>
       </div>
       <div>
         <div class="doc-row doc-row--2">
@@ -552,14 +567,15 @@
     <p class="label">Kontak</p>
     <div>
       <h2>Mari berdiskusi</h2>
-      <p class="lead">Saya terbuka untuk interview dan siap mendemokan prototype website serta presentasi rencana Instagram secara langsung.</p>
+      <p class="lead">Saya terbuka untuk wawancara dan siap mendemokan prototype website, presentasi rencana media sosial, serta contoh konten secara langsung.</p>
       <ul class="contact-list">
         <li><span class="label">WhatsApp</span><a href="https://wa.me/6281370362452" target="_blank" rel="noopener">0813-7036-2452</a><button class="copy" type="button" data-copy="081370362452">Salin</button></li>
         <li><span class="label">Email</span><a href="mailto:afdhal172004@gmail.com">afdhal172004@gmail.com</a><button class="copy" type="button" data-copy="afdhal172004@gmail.com">Salin</button></li>
         <li><span class="label">Instagram</span><a href="https://www.instagram.com/iam_afdhal/" target="_blank" rel="noopener">@iam_afdhal</a></li>
+        <li><span class="label">Arsip dokumen</span><a href="https://drive.google.com/drive/folders/1wiqInwtiisKpLvLxgm5ldBmBSSnZKqB8" target="_blank" rel="noopener">Folder Google Drive: CV, portofolio, sertifikat, dan rencana media sosial</a></li>
         <li><span class="label">Lokasi</span><span class="v">Banda Aceh, Aceh</span></li>
       </ul>
-      <div class="btns"><a class="btn btn--light" href="files/CV_Afdhal.pdf" download>Unduh CV (PDF)</a><a class="btn btn--ghost" href="https://wa.me/6281370362452" target="_blank" rel="noopener">Chat WhatsApp</a></div>
+      <div class="btns"><a class="btn btn--light" href="files/CV_Afdhal.pdf" download>Unduh CV (PDF)</a><a class="btn btn--ghost" href="https://drive.google.com/drive/folders/1wiqInwtiisKpLvLxgm5ldBmBSSnZKqB8" target="_blank" rel="noopener">Arsip Google Drive</a><a class="btn btn--ghost" href="https://wa.me/6281370362452" target="_blank" rel="noopener">Chat WhatsApp</a><a class="btn btn--ghost" href="mailto:afdhal172004@gmail.com">Kirim email</a></div>
     </div>
   </div>
 </section>

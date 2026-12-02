@@ -88,7 +88,7 @@
 
   if (!('IntersectionObserver' in window)) { root.classList.remove('js'); return; }
 
-  var sel = '.sec-head, .lead, .roles > div, .skills > *, .certs > *, h3, .tbl-wrap, .sk-audit > div, .sk-two > div, .sk-road > div, .ig-plan > *, .ig-tpl figure, .ig-audit > *, .ig-ba > *, .vids > *, .doc-row figure, .doc-main, .feature .wrap > *, .contact .wrap > *, .sk-bars, details, .band .wrap > p';
+  var sel = '.sec-head, .lead, .roles > div, .skills > *, .certs > *, h3, .tbl-wrap, .sk-audit > div, .sk-two > div, .sk-road > div, .ig-plan > *, .ig-tpl figure, .ig-audit > *, .ig-ba > *, .vids > *, .doc-row figure, .doc-main, .feature .wrap > *, .contact .wrap > *, .sk-bars, .mm > *, .mm-grid > *, details, .band .wrap > p';
   var els = Array.prototype.slice.call(document.querySelectorAll('main ' + sel));
   els = els.filter(function (e) { return !e.closest('.hero') && !e.closest('.rv') || e.classList.contains('sk-bars'); });
   els.forEach(function (e) {
